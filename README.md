@@ -2,7 +2,7 @@
 
 A financial analysis of Too Good To Go's business model, built on the group's consolidated annual report for 2025. The repository holds the data I extracted, the Python script that computes the ratios, and the charts used in the analysis.
 
-This work continues my IB Extended Essay, which studied Too Good To Go's European growth and circular economy model between 2018 and 2024. The essay looked at strategy and mission; this project looks at the accounts.
+This work continues my [IB Extended Essay](https://github.com/afernandezandreo/too-good-to-go-extended-essay), which studied Too Good To Go's European growth and circular economy model between 2018 and 2024. The essay looked at strategy and mission; this project looks at the accounts.
 
 ## Key findings
 
@@ -64,4 +64,4 @@ The script prints the key metrics and regenerates every file in `charts/` and `o
 **Alejandro Fernández Andreo**, BBA student at Universidad Autónoma de Madrid (Data Analytics for Business track).
 [Website](https://afernandezandreo.com) · [LinkedIn](https://www.linkedin.com/in/afernandezandreo)
 
-A longer written version of this analysis is in preparation for publication; a link will be added here once it is out.
+A longer written version of this analysis was published in AFS Forum (UAM Finance Society).
